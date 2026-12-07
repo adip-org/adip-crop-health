@@ -4,8 +4,6 @@ Farmers send a crop photo and symptoms from a mobile app. An AI model gives init
 Uncertain or failed cases go to an extension worker in the farmer's woreda, who replies through
 a web portal. The farmer gets an in-app notification.
 
-Courses: Software Component Design (SWEG5107) and Software Configuration Management.
-
 ## Status
 Phase 1: configuration identification and repository setup. No application code yet.
 
