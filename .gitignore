@@ -12,3 +12,11 @@ coverage/
 Thumbs.db
 .idea/
 .vscode/
+*.db
+*.sqlite
+*.sqlite3
+.flutter-plugins
+.flutter-plugins-dependencies
+*.iml
+ios/Pods/
+android/.gradle/
