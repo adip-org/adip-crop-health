@@ -1,8 +1,8 @@
 # Current scope
 
-Source: ADIP Integrated SCD and SCM Requirements v0.2 (ADIP-REQ-SRS-001) and the
-Group 2 SWEG5107 proposal (ADIP-REQ-PRP-001). CI register entry: pending in
-ADIP-DOC-CID-001.
+Source: Group 2 SWEG5107 proposal (ADIP-REQ-PRP-001) and the Phase 1 scope
+decisions. A full SRS (ADIP-REQ-SRS-001) is planned; until it exists, this file is
+the requirements item. CI ID: ADIP-REQ-SCP-001, registered in ADIP-DOC-CID-001.
 
 ## Stack
 Flutter (farmer app), Next.js (worker portal), NestJS (backend), PostgreSQL,
